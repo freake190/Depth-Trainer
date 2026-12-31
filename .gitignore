@@ -1,0 +1,7 @@
+names.h
+build/
+*.elf
+*.map
+*.bin
+.DS_Store
+Thumbs.db
